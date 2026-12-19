@@ -1,0 +1,1513 @@
+/* =========================================
+   1. GLOBAL SETTINGS
+========================================= */
+
+/* GLOBAL FONT AND DEFAULT TEXT COLOR */
+* {
+    font-family: "Agmena Pro Book", serif;
+    box-sizing: border-box;
+    color: white;
+}
+
+/* UNIFORM TEXT SIZE */
+#content-area *,
+#sub-navigation *,
+#subsection-navigation-legend,
+#light-mode-link,
+#page-title {
+    font-size: 20px !important;
+    font-weight: normal !important;
+}
+
+
+/* =========================================
+   2. PAGE BACKGROUND
+========================================= */
+
+html,
+body {
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    position: relative;
+    isolation: isolate;
+
+    background-image: url("assets/ui/background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+
+    background-image: url("assets/ui/main_menu.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    mix-blend-mode: multiply;
+    opacity: 0.95;
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+
+/* =========================================
+   3. MAIN NAVIGATION
+========================================= */
+
+/* NAVIGATION CONTAINER */
+#navigation-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+
+    background-image: url("assets/ui/default_row.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+/* LEFT AND RIGHT DECORATIONS */
+#navigation-left,
+#navigation-right {
+    width: auto;
+    height: 35px;
+    margin: 0 20px;
+    object-fit: contain;
+}
+
+/* NAVIGATION BUTTON CONTAINER */
+#main-navigation {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    position: relative;
+}
+
+/* NAVIGATION BUTTONS */
+#main-navigation button {
+    position: relative;
+    z-index: 1;
+
+    width: 80px;
+    height: 80px;
+    padding: 5px;
+
+    background-color: transparent;
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    border: none;
+    cursor: pointer;
+}
+
+/* NAVIGATION ICONS */
+#main-navigation img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+/* NAVIGATION SLIDING HIGHLIGHT */
+#navigation-highlight {
+    position: absolute;
+
+    width: 80px;
+    height: 80px;
+
+    top: 50%;
+    left: 0;
+
+    background-image: url("assets/ui/highlight_menu.png");
+    background-size: 135% 135%;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    pointer-events: none;
+    z-index: 0;
+
+    transition: transform 0.1s ease;
+}
+
+
+/* =========================================
+   4. PAGE TITLE
+========================================= */
+
+#page-title {
+    color: white;
+    text-align: center;
+    margin: 20px 0 0;
+}
+
+
+/* =========================================
+   5. PORTFOLIO LAYOUT
+========================================= */
+
+/* MAIN PORTFOLIO CONTAINER */
+#portfolio-layout {
+    display: flex;
+    align-items: stretch;
+
+    width: 100%;
+    height: calc(100vh - 15px);
+    min-height: calc(100vh - 120px);
+
+    padding: 20px;
+    padding-left: 40px;
+
+    overflow: hidden;
+
+    background-image: url("assets/ui/portfolio_section.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    gap: 0;
+}
+
+/* HIDDEN ELEMENTS */
+.hidden {
+    display: none;
+}
+
+/* RIGHT CONTENT AREA */
+#content-area {
+    flex: 4;
+    min-width: 0;
+
+    height: calc(100vh - 210px);
+    max-height: calc(100vh - 210px);
+
+    padding-bottom: 15px;
+    padding-right: 40px;
+
+    box-sizing: border-box;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    scrollbar-width: thin;
+    scrollbar-color: #C8AA62 transparent;
+}
+
+#content-area::-webkit-scrollbar {
+    width: 6px;
+}
+
+#content-area::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+#content-area::-webkit-scrollbar-thumb {
+    background: #C8AA62;
+    border-radius: 10px;
+}
+
+#content-area::-webkit-scrollbar-button {
+    display: none !important;
+}
+
+#content-area p {
+    color: white;
+}
+
+
+/* =========================================
+   6. SECONDARY NAVIGATION
+========================================= */
+
+/* SUB-NAVIGATION CONTAINER */
+#sub-navigation {
+    display: flex;
+    flex-direction: column;
+
+    flex: 3;
+    min-width: 0;
+
+    height: calc(100vh - 210px);
+    max-height: calc(100vh - 210px);
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    scrollbar-width: thin;
+    scrollbar-color: #C8AA62 transparent;
+}
+
+/* SUB-NAVIGATION BUTTONS */
+#sub-navigation button {
+    width: 100%;
+    padding: 12px 20px;
+
+    background-image: url("assets/ui/default_row.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-color: transparent;
+
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+/* ACTIVE SUB-NAVIGATION */
+#sub-navigation button.active {
+    filter: brightness(2);
+}
+
+/* SUB-NAVIGATION SCROLLBAR */
+#sub-navigation::-webkit-scrollbar {
+    width: 6px;
+}
+
+#sub-navigation::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+#sub-navigation::-webkit-scrollbar-thumb {
+    background: #C8AA62;
+    border-radius: 10px;
+}
+
+#sub-navigation::-webkit-scrollbar-button,
+#sub-navigation::-webkit-scrollbar-button:single-button,
+#sub-navigation::-webkit-scrollbar-button:vertical:start:decrement,
+#sub-navigation::-webkit-scrollbar-button:vertical:end:increment {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+    background: transparent !important;
+}
+
+
+/* =========================================
+   7. VERTICAL DIVIDERS
+========================================= */
+
+.vertical-divider {
+    flex: 0 0 18px;
+
+    width: 18px;
+    height: calc(100vh - 210px);
+    max-height: calc(100vh - 210px);
+
+    object-fit: fill;
+    align-self: center;
+    margin: 0 20px;
+
+    transform: translateY(-75px);
+}
+
+
+/* =========================================
+   8. IMAGE DISPLAY AND GALLERY
+========================================= */
+
+/* IMAGE DISPLAY CONTAINER */
+#introduction-display,
+.introduction-display {
+    position: relative;
+
+    display: block;
+    flex: 3;
+    min-width: 0;
+
+    height: calc(100vh - 210px);
+    max-height: calc(100vh - 210px);
+
+    align-self: flex-start;
+    margin: 0;
+}
+
+/* DISPLAY FRAME */
+.display-frame {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    max-width: 100%;
+    object-fit: fill;
+}
+
+/* DISPLAY PICTURE */
+.display-picture {
+    position: absolute;
+
+    top: 50%;
+    left: 50%;
+
+    width: 82.5%;
+    height: 84%;
+
+    transform: translate(-50%, -50%);
+
+    object-fit: contain;
+    object-position: center;
+
+    max-width: 100%;
+    max-height: 100%;
+
+    z-index: 1;
+
+    -webkit-mask-image: radial-gradient(
+        ellipse,
+        black 75%,
+        transparent 100%
+    );
+
+    mask-image: radial-gradient(
+        ellipse,
+        black 75%,
+        transparent 100%
+    );
+}
+
+/* GALLERY ARROWS */
+.image-arrow {
+    position: absolute;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    background: none;
+    border: none;
+    padding: 0;
+
+    cursor: pointer;
+    z-index: 3;
+}
+
+#previous-image {
+    left: 0;
+}
+
+#next-image {
+    right: 0;
+}
+
+/* ARROW IMAGES */
+.image-arrow img {
+    display: block;
+    width: 32px;
+    height: auto;
+}
+
+/* ARROW HOVER */
+.image-arrow:hover {
+    opacity: 0.75;
+}
+
+/* ARROW ACTIVATION GLOW */
+.image-arrow.glow img {
+    filter: drop-shadow(0 0 6px #C8AA62)
+            drop-shadow(0 0 12px #C8AA62);
+
+    transition: filter 0.1s ease;
+}
+
+
+/* =========================================
+   9. SKILLS SECTION
+========================================= */
+
+/* FOUR-COLUMN SKILLS GRID */
+#skills .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* SKILL HEADING */
+#skills .skill-heading {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+#skills .skill-heading img {
+    width: 20px;
+    height: 20px;
+
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+#skills .skill-heading h2 {
+    margin: 0;
+    color: #C8AA62;
+}
+
+/* SKILL CONTENT */
+#skills .skill-content {
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+
+    margin-top: 12px;
+}
+
+/* SKILL DIVIDER */
+#skills .skill-divider {
+    flex: 0 0 5px;
+
+    width: 5px;
+    min-width: 5px;
+    margin-left: 7px;
+
+    background-image: url("assets/ui/vertical_divider.png");
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: 100% 100%;
+}
+
+/* SKILL EXAMPLES */
+#skills .skill-content ul {
+    flex: 1;
+    min-width: 0;
+
+    margin: 0;
+    padding: 0 0 0 6px;
+
+    list-style: none;
+}
+
+#skills .skill-content li {
+    list-style: none;
+    margin-bottom: 6px;
+}
+
+
+/* =========================================
+   10. PROJECTS AND ACHIEVEMENTS SECTION
+========================================= */
+
+/* PROJECT DESCRIPTION SPACING */
+#projects .subsection p {
+    margin: 0 0 6px 0;
+}
+
+/* ACHIEVEMENT DESCRIPTION SPACING */
+#achievements .subsection p {
+    margin: 0 0 6px 0;
+}
+
+/* PROJECT HORIZONTAL DIVIDER */
+#projects .horizontal-divider {
+    display: block;
+
+    width: 100%;
+    height: 5px;
+
+    object-fit: fill;
+    margin-right: auto;
+}
+
+/* ACHIEVEMENT HORIZONTAL DIVIDER */
+#achievements .horizontal-divider {
+    display: block;
+
+    width: 100%;
+    height: 5px;
+
+    object-fit: fill;
+    margin-right: auto;
+}
+
+
+/* =========================================
+   11. ACHIEVEMENTS SECTION
+========================================= */
+
+/* ACHIEVEMENT TABLE */
+#achievements .achievement-table {
+    border-collapse: collapse;
+    border: none;
+
+    width: 100%;
+    max-width: 100%;
+
+    table-layout: auto;
+    margin: 0;
+}
+
+/* ACHIEVEMENT TABLE CELLS */
+#achievements .achievement-table td {
+    border: none;
+    padding: 0 12px 6px 0;
+    vertical-align: top;
+}
+
+/* FIRST COLUMN - LABELS */
+#achievements .achievement-table td:first-child {
+    text-align: left;
+    white-space: nowrap;
+}
+
+/* SECOND COLUMN - VALUES */
+#achievements .achievement-table td:last-child {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================
+   12. CONTACT SECTION
+========================================= */
+
+/* CONTACT SUBSECTION */
+#contact .subsection {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+}
+
+/* CONTACT CONTENT */
+#contact .contact-content {
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+
+    width: fit-content;
+    margin: 0 auto;
+}
+
+/* CONTACT DIVIDER */
+#contact .contact-divider {
+    flex: 0 0 5px;
+
+    width: 5px;
+    min-width: 5px;
+    margin-left: 7px;
+
+    background-image: url("assets/ui/vertical_divider.png");
+    background-repeat: no-repeat;
+    background-position: top;
+    background-size: 100% 100%;
+}
+
+/* CONTACT TABLE */
+#contact .contact-table {
+    border-collapse: collapse;
+    border: none;
+    width: auto;
+}
+
+/* CONTACT TABLE CELLS */
+#contact .contact-table td {
+    border: none;
+    padding: 0 30px 6px 6px;
+
+    vertical-align: top;
+    white-space: nowrap;
+}
+
+#contact .contact-table td:first-child {
+    text-align: left;
+}
+
+#contact .contact-table td:last-child {
+    text-align: right;
+}
+
+
+/* =========================================
+   13. NO-GALLERY LAYOUT
+========================================= */
+
+/* HIDE SECONDARY NAVIGATION, IMAGE, AND DIVIDER */
+#portfolio-layout.no-gallery-layout #sub-navigation,
+#portfolio-layout.no-gallery-layout #introduction-display,
+#portfolio-layout.no-gallery-layout > .vertical-divider {
+    display: none;
+}
+
+/* EXPAND CONTENT AREA */
+#portfolio-layout.no-gallery-layout #content-area {
+    flex: 1;
+    width: 100%;
+    min-width: 0;
+}
+
+
+/* =========================================
+   14. NO-IMAGE LAYOUT
+========================================= */
+
+/* HIDE IMAGE DISPLAY AND SECOND DIVIDER */
+#portfolio-layout.no-image-layout #introduction-display,
+#portfolio-layout.no-image-layout .content-divider {
+    display: none;
+}
+
+/* DESKTOP: 1201px AND ABOVE */
+@media (min-width: 1201px) {
+    #portfolio-layout.no-image-layout #sub-navigation {
+        flex: 0 0 calc((100% - 156px) * 0.3);
+        min-width: 0;
+    }
+}
+
+/* LAPTOP: 901px TO 1200px */
+@media (min-width: 901px) and (max-width: 1200px) {
+    #portfolio-layout.no-image-layout #sub-navigation {
+        flex: 0 0 calc((100% - 124px) * 0.25);
+        min-width: 0;
+    }
+}
+
+/* EXPAND ONLY INFORMATION COLUMN */
+#portfolio-layout.no-image-layout #content-area {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+
+/* =========================================
+   15. LINKS
+========================================= */
+
+/* UNVISITED LINKS */
+a:link {
+    color: #908f69;
+    text-decoration: none;
+}
+
+/* VISITED LINKS */
+a:visited {
+    color: #C8AA62;
+    text-decoration: none;
+}
+
+/* LINK HOVER */
+a:hover {
+    color: #C8AA62;
+    text-decoration: none;
+    text-shadow: 0 0 5px #C8AA62,
+                 0 0 10px #C8AA62;
+}
+
+/* LINKED HEADINGS */
+a h2 {
+    color: inherit;
+    text-decoration: none;
+}
+
+
+/* =========================================
+   16. SUBSECTION NAVIGATION LEGEND
+========================================= */
+
+#subsection-navigation-legend {
+    position: fixed;
+
+    bottom: 15px;
+    left: 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: white;
+}
+
+#subsection-navigation-legend img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+
+/* =========================================
+   17. RESPONSIVE DESIGN
+========================================= */
+
+
+/* -----------------------------------------
+   DESKTOP: 1201px AND ABOVE
+----------------------------------------- */
+
+@media (min-width: 1201px) {
+    #portfolio-layout {
+        display: flex;
+        flex-direction: row;
+        align-items: stretch;
+    }
+
+    #sub-navigation {
+        display: flex;
+        flex-direction: column;
+
+        flex: 3;
+        min-width: 0;
+
+        height: calc(100vh - 210px);
+        max-height: calc(100vh - 210px);
+    }
+
+    #introduction-display {
+        display: block;
+        flex: 3;
+        min-width: 0;
+        align-self: flex-start;
+    }
+
+    #content-area {
+        flex: 4;
+        min-width: 0;
+    }
+
+    .vertical-divider {
+        display: block;
+    }
+
+    #skills .skills-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+
+/* -----------------------------------------
+   LAPTOP: 901px TO 1200px
+----------------------------------------- */
+
+@media (min-width: 901px) and (max-width: 1200px) {
+
+    /* MAIN NAVIGATION */
+    #navigation-left,
+    #navigation-right {
+        height: 28px;
+        margin: 0 10px;
+    }
+
+    #main-navigation {
+        gap: 10px;
+    }
+
+    #main-navigation button {
+        width: 65px;
+        height: 65px;
+    }
+
+    #main-navigation img {
+        width: 55px;
+        height: 55px;
+    }
+
+    /* PORTFOLIO LAYOUT */
+    #portfolio-layout {
+        display: flex;
+        flex-direction: row;
+        padding: 15px;
+    }
+
+    /* COLUMN SIZES */
+    #sub-navigation {
+        display: flex;
+        flex-direction: column;
+
+        flex: 2;
+        min-width: 0;
+
+        height: calc(100vh - 210px);
+        max-height: calc(100vh - 210px);
+
+        overflow-y: auto;
+        overflow-x: hidden;
+
+        scrollbar-width: thin;
+        scrollbar-color: #C8AA62 transparent;
+    }
+
+    #introduction-display {
+        display: block;
+        flex: 3;
+        min-width: 0;
+    }
+
+    #content-area {
+        flex: 3;
+        min-width: 0;
+        padding-right: 15px;
+    }
+
+    /* VERTICAL DIVIDERS */
+    .vertical-divider {
+        display: block;
+        margin: 0 12px;
+
+        height: calc(100vh - 210px);
+        max-height: calc(100vh - 210px);
+
+        transform: translateY(-80px);
+    }
+
+    /* TEXT SIZE */
+    #content-area *,
+    #sub-navigation * {
+        font-size: 16px !important;
+    }
+
+    #page-title {
+        font-size: 28px !important;
+    }
+
+    /* SKILLS */
+    #skills .skills-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+
+/* -----------------------------------------
+   TABLET: 900px AND BELOW
+   IMAGE LEFT, CONTENT RIGHT
+----------------------------------------- */
+
+@media (max-width: 900px) {
+
+    /* PAGE SCROLLING */
+    html,
+    body {
+        height: auto;
+        min-height: 100%;
+
+        overflow-x: hidden;
+        overflow-y: auto;
+    }
+
+    /* MAIN NAVIGATION */
+    #navigation-container {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+    }
+
+    #navigation-left,
+    #navigation-right {
+        display: none;
+    }
+
+    #main-navigation {
+        display: flex;
+        width: 100%;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+    #main-navigation button {
+        width: 55px;
+        height: 55px;
+        padding: 3px;
+    }
+
+    #main-navigation img {
+        width: 48px;
+        height: 48px;
+    }
+
+    /* PAGE TITLE */
+    #page-title {
+        font-size: 26px !important;
+        margin: 15px 0;
+    }
+
+    /* PORTFOLIO LAYOUT */
+    #portfolio-layout {
+        display: grid;
+
+        grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+        grid-template-rows: max-content auto;
+
+        align-items: start;
+        align-content: start;
+
+        width: 100%;
+        height: auto;
+        min-height: calc(100vh - 100px);
+
+        padding: 15px;
+        gap: 10px;
+
+        overflow: visible;
+    }
+
+    /* SECONDARY NAVIGATION - TOP */
+    #sub-navigation {
+        display: flex;
+        flex-direction: row;
+
+        grid-column: 1 / -1;
+        grid-row: 1;
+
+        width: 100%;
+        min-width: 0;
+        max-width: 100%;
+
+        height: auto;
+        max-height: none;
+        flex: none;
+
+        justify-content: flex-start;
+        align-items: center;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        padding: 0 10px 8px;
+        margin: 0;
+
+        box-sizing: border-box;
+
+        scrollbar-width: thin;
+        scrollbar-color: #C8AA62 transparent;
+
+        direction: ltr;
+    }
+
+    /* SECONDARY NAVIGATION BUTTONS */
+    #sub-navigation button {
+        flex: 0 0 auto;
+
+        width: auto;
+        min-width: 125px;
+
+        padding: 10px 25px;
+        margin: 0;
+
+        white-space: nowrap;
+    }
+
+    /* HIDE VERTICAL DIVIDERS */
+    .vertical-divider {
+        display: none;
+    }
+
+    /* IMAGE DISPLAY - LEFT */
+    #introduction-display,
+    .introduction-display {
+        display: block;
+
+        grid-column: 1;
+        grid-row: 2;
+
+        width: 100%;
+        max-width: none;
+        min-width: 0;
+
+        height: auto;
+        max-height: none;
+
+        margin: 0;
+        padding: 0;
+
+        align-self: start;
+        justify-self: stretch;
+    }
+
+    .display-frame {
+        display: block;
+
+        width: 100%;
+        height: auto;
+        max-height: none;
+    }
+
+    .display-picture {
+        max-width: 100%;
+        max-height: 100%;
+    }
+
+    /* GALLERY ARROWS */
+    .image-arrow img {
+        width: 24px;
+    }
+
+    /* CONTENT AREA - RIGHT */
+    #content-area {
+        grid-column: 2;
+        grid-row: 2;
+
+        width: 100%;
+        min-width: 0;
+
+        height: auto;
+        max-height: none;
+
+        padding: 5px;
+
+        overflow-y: visible;
+        overflow-x: hidden;
+
+        overflow-wrap: anywhere;
+    }
+
+    /* TEXT SIZE */
+    #content-area *,
+    #sub-navigation *,
+    #subsection-navigation-legend,
+    #light-mode-link {
+        font-size: 15px !important;
+    }
+
+    /* SUBSECTION NAVIGATION LEGEND - ORIGINAL POSITION */
+    #subsection-navigation-legend {
+        position: static;
+
+        display: flex !important;
+
+        grid-column: 1 / -1;
+
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+        gap: 0;
+
+        margin: 20px 0;
+    }
+
+    /* HIDE ORIGINAL NAVIGATION IMAGE AND TEXT */
+    #subsection-navigation-legend img,
+    #subsection-navigation-legend span {
+        display: none !important;
+    }
+
+    /* LIGHT MODE - REPLACES NAVIGATION LEGEND */
+    #light-mode-link {
+        display: block !important;
+
+        position: static !important;
+
+        width: auto !important;
+        margin: 0 !important;
+
+        text-align: center !important;
+    }
+
+    #light-mode-link p {
+        margin: 0 !important;
+    }
+
+    /* SKILLS: TWO COLUMNS */
+    #skills .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px 12px;
+    }
+
+    /* NO-GALLERY LAYOUT */
+    #portfolio-layout.no-gallery-layout {
+        display: block;
+    }
+
+    /* NO-IMAGE LAYOUT */
+    #portfolio-layout.no-image-layout {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #portfolio-layout.no-image-layout #content-area {
+        grid-column: 1 / -1;
+        grid-row: 2;
+    }
+}
+
+
+/* -----------------------------------------
+   MOBILE: 600px AND BELOW
+----------------------------------------- */
+
+@media (max-width: 600px) {
+
+    /* PAGE TITLE */
+    #page-title {
+        font-size: 23px !important;
+        margin: 12px 0;
+    }
+
+    /* MAIN NAVIGATION */
+    #main-navigation {
+        gap: 5px;
+    }
+
+    #main-navigation button {
+        width: 48px;
+        height: 48px;
+        padding: 2px;
+    }
+
+    #main-navigation img {
+        width: 42px;
+        height: 42px;
+    }
+
+    #main-navigation button.active {
+        background-size: 120% 120%;
+    }
+
+    /* PORTFOLIO LAYOUT */
+    #portfolio-layout {
+        padding: 10px;
+        gap: 8px;
+    }
+
+    /* SECONDARY NAVIGATION */
+    #sub-navigation button {
+        min-width: 125px;
+        padding: 10px 25px;
+    }
+
+    /* CONTENT TEXT */
+    #content-area *,
+    #sub-navigation *,
+    #subsection-navigation-legend,
+    #light-mode-link {
+        font-size: 15px !important;
+    }
+
+    #content-area h1,
+    #content-area h2,
+    #content-area h3 {
+        overflow-wrap: break-word;
+    }
+
+    /* GALLERY ARROWS */
+    .image-arrow img {
+        width: 24px;
+    }
+}
+
+
+/* -----------------------------------------
+   SMALL MOBILE: 705px AND BELOW
+----------------------------------------- */
+
+@media (max-width: 705px) {
+
+    /* MAIN NAVIGATION */
+    #main-navigation {
+        gap: 3px;
+    }
+
+    #main-navigation button {
+        width: 42px;
+        height: 42px;
+    }
+
+    #main-navigation img {
+        width: 36px;
+        height: 36px;
+    }
+
+    /* PAGE TITLE */
+    #page-title {
+        font-size: 20px !important;
+    }
+
+    /* PORTFOLIO LAYOUT: IMAGE ABOVE CONTENT */
+    #portfolio-layout {
+        display: grid;
+
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: max-content max-content max-content;
+
+        align-items: start;
+
+        padding: 10px;
+        gap: 15px;
+
+        height: auto;
+        min-height: calc(100vh - 100px);
+        overflow: visible;
+    }
+
+    /* SECONDARY NAVIGATION */
+    #sub-navigation {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    #sub-navigation button {
+        min-width: 110px;
+    }
+
+    /* IMAGE: TOP */
+    #introduction-display,
+    .introduction-display {
+        grid-column: 1;
+        grid-row: 2;
+
+        width: 100%;
+        height: auto;
+        max-height: none;
+    }
+
+    .display-frame {
+        width: 100%;
+        height: auto;
+    }
+
+    /* CONTENT: BELOW IMAGE */
+    #content-area {
+        grid-column: 1;
+        grid-row: 3;
+
+        width: 100%;
+        height: auto;
+        max-height: none;
+
+        padding: 5px;
+
+        overflow: visible;
+    }
+
+    /* TEXT */
+    #content-area *,
+    #sub-navigation *,
+    #subsection-navigation-legend,
+    #light-mode-link {
+        font-size: 15px !important;
+    }
+
+    /* GALLERY ARROWS */
+    .image-arrow img {
+        width: 20px;
+    }
+}
+
+
+/* =========================================
+   18. NAVIGATION RESIZE BEHAVIOR
+========================================= */
+
+#main-navigation.resizing #navigation-highlight {
+    transition: none !important;
+}
+
+
+/* =========================================
+   19. TABLET NAVIGATION ALIGNMENT
+========================================= */
+
+/* DEFAULT: CENTER ALL PAGES */
+@media (min-width: 601px) and (max-width: 900px) {
+
+    #sub-navigation {
+        justify-content: center;
+    }
+
+    /* ACHIEVEMENTS: LEFT AT 601px–900px */
+    body:has(#main-navigation button[data-tab="achievements"].active)
+    #sub-navigation {
+        justify-content: flex-start !important;
+    }
+}
+
+/* PROFILE: LEFT ONLY AT 601px–660px */
+@media (min-width: 601px) and (max-width: 660px) {
+
+    body:has(#main-navigation button[data-tab="profile"].active)
+    #sub-navigation {
+        justify-content: flex-start !important;
+    }
+}
+
+
+/* =========================================
+   20. SKILLS GRID - SMALL SCREENS
+========================================= */
+
+@media (max-width: 429px) {
+    #skills .skills-grid {
+        grid-template-columns: 1fr;
+        padding-left: 20px;
+    }
+}
+
+
+/* =========================================
+   21. NAVIGATION HOVER GLOW
+========================================= */
+
+/* MAIN NAVIGATION ICONS */
+#main-navigation button:not(.active):hover img {
+    filter: brightness(1.25);
+}
+
+/* SECONDARY NAVIGATION */
+#sub-navigation button:not(.active):hover {
+    filter: brightness(1.25);
+}
+
+/* GALLERY ARROWS */
+.image-arrow:hover img {
+    filter: drop-shadow(0 0 5px #C8AA62)
+            drop-shadow(0 0 10px #C8AA62);
+}
+
+
+/* =========================================
+   22. LIGHT MODE LINK
+========================================= */
+
+#light-mode-link {
+    position: fixed;
+    bottom: 20px;
+    right: 30px;
+    z-index: 1000;
+}
+
+#light-mode-link p {
+    margin: 0;
+}
+
+
+/* =========================================
+   23. LIGHT MODE
+========================================= */
+
+/* FORCE EVERYTHING WHITE */
+body.light-mode,
+body.light-mode * {
+    background: #fff !important;
+    background-image: none !important;
+    color: #fff !important;
+    border-color: #fff !important;
+    outline-color: #fff !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    filter: none !important;
+}
+
+/* REMOVE DECORATIVE OVERLAYS */
+body.light-mode::before,
+body.light-mode::after,
+body.light-mode *::before,
+body.light-mode *::after {
+    background: #fff !important;
+    background-image: none !important;
+    box-shadow: none !important;
+}
+
+/* HIDE ALL IMAGES */
+body.light-mode img {
+    visibility: hidden !important;
+}
+
+/* KEEP DARK MODE LINK VISIBLE WITH RED GLOW */
+body.light-mode #light-mode-link,
+body.light-mode #light-mode-link * {
+    color: #916969 !important;
+    background: transparent !important;
+    visibility: visible !important;
+    border: none !important;
+
+    text-shadow: 0 0 5px #C96A6A,
+                 0 0 10px #C96A6A;
+}
+
+/* DARK MODE LINK HOVER */
+body.light-mode #light-mode-link a:hover {
+    color: #C96A6A !important;
+
+    text-shadow: 0 0 5px #C96A6A,
+                 0 0 10px #C96A6A,
+                 0 0 15px #C96A6A !important;
+}
+
+
+/* =========================================
+   CONTACT SECTION - MOBILE FIX
+========================================= */
+
+@media (max-width: 429px) {
+
+    #contact .subsection {
+        width: 100%;
+        min-width: 0;
+        justify-content: center;
+    }
+
+    #contact .contact-content {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+        gap: 5px;
+        margin: 0;
+    }
+
+    #contact .contact-table {
+        width: 100%;
+        min-width: 0;
+        flex: 1;
+        table-layout: fixed;
+    }
+
+    #contact .contact-table td {
+        padding: 0 4px 6px;
+        white-space: normal;
+        overflow-wrap: anywhere;
+    }
+
+    #contact .contact-table td:first-child {
+        width: 40%;
+        text-align: left;
+    }
+
+    #contact .contact-table td:last-child {
+        width: 60%;
+        text-align: right;
+    }
+
+    #contact .contact-divider {
+        margin-left: 0;
+    }
+}
+
+
+/* =========================================
+   LIGHT MODE - HIDE SCROLLBAR COLORS
+========================================= */
+
+/* SCROLLBAR COLORS */
+body.light-mode,
+body.light-mode #content-area,
+body.light-mode #sub-navigation {
+    scrollbar-color: white white !important;
+}
+
+/* CHROME, EDGE, AND SAFARI */
+body.light-mode::-webkit-scrollbar,
+body.light-mode #content-area::-webkit-scrollbar,
+body.light-mode #sub-navigation::-webkit-scrollbar {
+    background: white !important;
+}
+
+body.light-mode::-webkit-scrollbar-thumb,
+body.light-mode #content-area::-webkit-scrollbar-thumb,
+body.light-mode #sub-navigation::-webkit-scrollbar-thumb {
+    background: white !important;
+    border-color: white !important;
+}
+
+body.light-mode::-webkit-scrollbar-track,
+body.light-mode #content-area::-webkit-scrollbar-track,
+body.light-mode #sub-navigation::-webkit-scrollbar-track {
+    background: white !important;
+}
