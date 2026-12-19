@@ -1,0 +1,789 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Portfolio</title>
+
+    <link rel="icon" type="image/png" href="assets/ui/favicon.png">
+    <link rel="stylesheet" href="style.css">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- LINK PREVIEW / SOCIAL MEDIA THUMBNAIL -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Aero Scarem Trono | Portfolio">
+    <meta property="og:description" content="My personal portfolio showcasing my profile, skills, projects, and achievements.">
+    <meta property="og:image" content="https://trono-wq.github.io/portfolio-website/assets/content/profile_personal_introduction.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://trono-wq.github.io/portfolio-website/assets/content/profile_personal_introduction.png">
+</head>
+
+<body>
+
+    <!-- =========================================
+         PAGE TITLE
+    ========================================== -->
+    <h1 id="page-title">Profile</h1>
+
+
+    <!-- =========================================
+         MAIN NAVIGATION
+    ========================================== -->
+    <div id="navigation-container">
+
+        <img
+            id="navigation-left"
+            src="assets/ui/navigation_menu_left.png"
+            alt=""
+        >
+
+        <nav id="main-navigation">
+
+            <div id="navigation-highlight"></div>
+
+            <button data-tab="profile">
+                <img src="assets/ui/navigation_menu_symbol_1_profile.png" alt="Profile">
+            </button>
+
+            <button data-tab="skills">
+                <img src="assets/ui/navigation_menu_symbol_2_skills.png" alt="Skills">
+            </button>
+
+            <button data-tab="projects">
+                <img src="assets/ui/navigation_menu_symbol_3_projects.png" alt="Projects">
+            </button>
+
+            <button data-tab="achievements">
+                <img src="assets/ui/navigation_menu_symbol_4_achievements.png" alt="Achievements">
+            </button>
+
+            <button data-tab="contact">
+                <img src="assets/ui/navigation_menu_symbol_5_contact_information.png" alt="Contact">
+            </button>
+
+        </nav>
+
+        <img
+            id="navigation-right"
+            src="assets/ui/navigation_menu_right.png"
+            alt=""
+        >
+
+    </div>
+
+
+    <!-- =========================================
+         PORTFOLIO LAYOUT
+    ========================================== -->
+    <div id="portfolio-layout">
+
+        <!-- =====================================
+             LEFT COLUMN: SUB NAVIGATION
+        ====================================== -->
+        <nav id="sub-navigation">
+        </nav>
+
+        <img
+            src="assets/ui/vertical_divider.png"
+            class="vertical-divider subnav-divider"
+            alt=""
+        >
+
+
+        <!-- =====================================
+             MIDDLE COLUMN: IMAGE DISPLAY
+        ====================================== -->
+        <div id="introduction-display">
+
+            <!-- DISPLAY FRAME -->
+            <img
+                src="assets/ui/display_panel.png"
+                class="display-frame"
+                alt=""
+            >
+
+            <!-- DISPLAY IMAGE -->
+            <img
+                src="assets/content/profile_personal_introduction.png"
+                class="display-picture"
+                alt=""
+            >
+
+            <!-- IMAGE GALLERY CONTROLS -->
+            <button id="previous-image" class="image-arrow">
+                <img src="assets/ui/left_arrow.png" alt="Previous image">
+            </button>
+
+            <button id="next-image" class="image-arrow">
+                <img src="assets/ui/right_arrow.png" alt="Next image">
+            </button>
+
+        </div>
+
+        <img
+            src="assets/ui/vertical_divider.png"
+            class="vertical-divider content-divider"
+            alt=""
+        >
+
+
+        <!-- =====================================
+             RIGHT COLUMN: CONTENT
+        ====================================== -->
+        <main id="content-area">
+
+            <!-- =================================
+                 PROFILE
+            ================================== -->
+            <section id="profile" class="portfolio-section">
+
+                <div class="subsection" data-label="Personal Introduction">
+                    <h2>Personal Introduction</h2>
+                    <p>My name is Aero Scarem M. Trono, I am 19 years old and currently a first-year Bachelor of Science in Information Technology student at the Polytechnic University of the Philippines – San Pedro Campus (PUPSC), aspiring to become a Data Analyst in the future</p>
+                </div>
+
+                <div class="subsection" data-label="Personal Background">
+                    <h2>Personal Background</h2>
+                    <p>I was born in Doha, Qatar and moved to the Philippines at 9 years old. I am the second oldest of four children in a nuclear household. I grew up in a comfortable upper-middle-class household in Qatar, where going outside just to play was less common, making me more accustomed to staying indoors. Moving to the Philippines was a relatively easy transition, as our lifestyle remained middle-class. With my parents coming from both the province and the city, I also had the opportunity to experience both environments. Until senior high school, I aspired to become a civil engineer but due to certain circumstances, I eventually changed direction and pursued BSIT.</p>
+                </div>
+
+                <div class="subsection" data-label="Education">
+                    <h2>Education</h2>
+                    <p>I began my education at Young Achievers Montisorri (YAM) during kindergarten, continued my elementary years at Philippine Internation School Qatar (PISQ), and completed my intermediate education at Conception Kids Learning Center (CKLC). For junior high school, I attended Pacita Complex Senior High School (PCNHS), followed by senior high school at Pacita Complex Senior High School (PCSHS). I am currently pursuing a Bachelor of Science in Information Technology at the Polytechnic University of the Philippines – San Pedro Campus (PUPSC)</p>
+                </div>
+
+                <div class="subsection" data-label="Interests & Hobbies">
+                    <h2>Interests & Hobbies</h2>
+                    <p>My interests and hobbies include drawing, playing basketball, organizing my personal belongings and digital files, listening to music, and exploring different forms of entertainment, such as stand-up comedy, superhero media, and video games. I also enjoy spending time on my own while engaging in activities that interest me.</p>
+                </div>
+
+            </section>
+
+
+            <!-- =================================
+                 SKILLS
+            ================================== -->
+            <section id="skills" class="portfolio-section">
+
+                <div class="subsection" data-label="Skills">
+
+                    <div class="skills-grid">
+
+                        <!-- TECHNICAL SKILLS -->
+                        <div class="skill-column">
+
+                            <div class="skill-heading">
+                                <img src="assets/ui/skills_technical_icon.png" alt="">
+                                <h2>Technical Skills</h2>
+                            </div>
+
+                            <div class="skill-content">
+
+                                <div class="skill-divider"></div>
+
+                                <ul>
+                                    <li>Languages (Python, C#, Kotlin)</li>
+                                    <li>Software and Applications</li>
+                                    <li>Computer Troubleshooting</li>
+                                    <li>Data Handling and Organization</li>
+                                    <li>Spreadsheet Proficiency</li>
+                                </ul>
+
+                            </div>
+                        </div>
+
+
+                        <!-- PRACTICAL SKILLS -->
+                        <div class="skill-column">
+
+                            <div class="skill-heading">
+                                <img src="assets/ui/skills_practical_icon.png" alt="">
+                                <h2>Practical Skills</h2>
+                            </div>
+
+                            <div class="skill-content">
+
+                                <div class="skill-divider"></div>
+
+                                <ul>
+                                    <li>Problem-Solving</li>
+                                    <li>Information Gathering</li>
+                                    <li>Documentation</li>
+                                    <li>Organization and Planning</li>
+                                    <li>Basic Technical Tasks</li>
+                                </ul>
+
+                            </div>
+                        </div>
+
+
+                        <!-- INTERPERSONAL SKILLS -->
+                        <div class="skill-column">
+
+                            <div class="skill-heading">
+                                <img src="assets/ui/skills_interpersonal_&_leadership_icon.png" alt="">
+                                <h2>Interpersonal Skills</h2>
+                            </div>
+
+                            <div class="skill-content">
+
+                                <div class="skill-divider"></div>
+
+                                <ul>
+                                    <li>Teamwork and Collaboration</li>
+                                    <li>Leadership</li>
+                                    <li>Adaptability</li>
+                                    <li>Independent Work</li>
+                                    <li>Conflict Resolution</li>
+                                </ul>
+
+                            </div>
+                        </div>
+
+
+                        <!-- COGNITIVE SKILLS -->
+                        <div class="skill-column">
+
+                            <div class="skill-heading">
+                                <img src="assets/ui/skills_academic_&_cognitive_icon.png" alt="">
+                                <h2>Cognitive Skills</h2>
+                            </div>
+
+                            <div class="skill-content">
+
+                                <div class="skill-divider"></div>
+
+                                <ul>
+                                    <li>Analytical Thinking</li>
+                                    <li>Information Processing</li>
+                                    <li>Written Communication</li>
+                                    <li>Presentation Skills</li>
+                                    <li>Critical Thinking</li>
+                                </ul>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- =================================
+                 PROJECTS
+            ================================== -->
+            <section id="projects" class="portfolio-section">
+
+                <!-- MONEY LITE -->
+                <div class="subsection" data-label="money lite">
+
+                    <a href="https://github.com/trono-wq/money_lite"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <h2>money lite</h2>
+                    </a>
+
+                    <p>A personal finance tracking application designed to help users manage their daily finances by recording allowances, expenses, debts, and credits. It provides date-based financial records, allowing users to monitor their money and keep track of their financial activities.</p>
+
+                    <img
+                        src="assets/ui/horizontal_divider.png"
+                        class="horizontal-divider"
+                        alt=""
+                    >
+
+                    <p>Contribution: Full applicaiton development</p><br>
+
+                </div>
+
+
+                <!-- SHOPPING LIST -->
+                <div class="subsection" data-label="shopping list">
+
+                    <a href="https://github.com/trono-wq/shopping_list"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <h2>shopping list</h2>
+                    </a>
+
+                    <p>A shopping organization application that allows users to create and manage personalized shopping lists through a hierarchical structure of places, categories, items, and brands. It features individual and group item selection, search functionality, and completion tracking to make shopping needs easier to organize and manage.</p>
+
+                    <img
+                        src="assets/ui/horizontal_divider.png"
+                        class="horizontal-divider"
+                        alt=""
+                    >
+
+                    <p>Contribution: Full applicaiton development</p><br>
+
+                </div>
+
+
+                <!-- ELLIE -->
+                <div class="subsection" data-label="Ellie">
+
+                    <a href="https://github.com/Zelycx/Overseer"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <h2>Overseer</h2>
+                    </a>
+
+                    <p>AI-powered shopping and personal finance assistant. Its purpose is to help users understand their shopping expenses, evaluate purchases against their budget and available balance, and make more informed spending decisions through AI assistance </p>
+
+                    <img
+                        src="assets/ui/horizontal_divider.png"
+                        class="horizontal-divider"
+                        alt=""
+                    >
+
+                    <p>Contribution: Kotlin (Application logic and functionality), XML (User interface design and layout implementation)</p><br>
+
+                    <p>
+                    </p>
+
+                </div>
+
+
+                <!-- OVERSEER -->
+                <div class="subsection" data-label="Overseer">
+
+                    <a href="https://github.com/Zelycx/PayPal-Hackathon"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <h2>Ellie</h2>
+                    </a>
+
+                    <p>A hybrid AI-powered study and productivity workspace with responsive Web and native Android applications. It brings tasks, schedules, learning materials, and intelligent assistance into one organized environment.</p>
+
+                    <img
+                        src="assets/ui/horizontal_divider.png"
+                        class="horizontal-divider"
+                        alt=""
+                    >
+
+                    <p>Contribution: TypeScript, React (Applicaiton logic and functionality), React, Tailwind CSS (User interface)</p><br>
+
+                    <p>
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================
+                 ACHIEVEMENTS
+            ================================== -->
+            <section id="achievements" class="portfolio-section">
+
+                <!-- CODESPARK 2026 -->
+                <div class="subsection" data-label="CODESPARK 2026">
+
+                    <h2>CODESPARK 2026</h2>
+
+                    <table class="achievement-table">
+                        <tr><td>Category:</td><td>Technology / Programming (Hackaton)</td></tr>
+                        <tr><td>Organization:</td><td>PUPSC</td></tr>
+                        <tr><td>Placement:</td><td>3rd</td></tr>
+                        <tr><td>Level:</td><td>School Level</td></tr>
+                        <tr><td>Year:</td><td>2026</td></tr>
+                        <tr><td>Submission:</td><td>ESC Route</td></tr>
+                        <tr><td>Contribution:</td><td>Rounded Corner Customizer, House</td></tr>
+                    </table>
+
+                    <img
+                        src="assets/ui/horizontal_divider.png"
+                        class="horizontal-divider"
+                        alt=""
+                    >
+
+                    <p>A map-based emergency assistance application that helps users quickly locate essential emergency services nearby. It features three dedicated buttons for finding the nearest hospital, police station, and evacuation center, making it easier for users to access critical services during emergencies.</p>
+
+                </div>
+
+
+                <!-- GAME JAM+ MANILA -->
+                <div class="subsection" data-label="GAME JAM+ MANILA">
+
+                    <h2>GAME JAM+ MANILA</h2>
+
+                    <table class="achievement-table">
+                        <tr><td>Category:</td><td>Technology / Programming (Game Jam)</td></tr>
+                        <tr>
+                            <td>Organization:</td>
+                            <td>
+                                <a href="https://www.gamejamplus.com/"
+                                   target="_blank"
+                                   rel="noopener noreferrer"> GameJamPlus</a>
+                            </td>
+                        </tr>
+                        <tr><td>Placement:</td><td>Participant</td></tr>
+                        <tr><td>Level:</td><td>International</td></tr>
+                        <tr><td>Year:</td><td>2026</td></tr>
+                        <tr>
+                            <td>Submission:</td>
+                            <td>
+                                <a href="
+https://drive.google.com/file/d/1R5ERWU71eoIXuo0p1V4ePzJKAoY3gKnq/view?usp=sharing"
+                                   target="_blank"
+                                   rel="noopener noreferrer">As It Wasn't</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Contribution:</td>
+                            <td>
+                                <a href="
+https://drive.google.com/drive/folders/1L7sMP966SfDUiRDkKuLA7yemh0T-0f0x?fbclid=IwY2xjawWSKXVleHRuA2FlbQIxMABwZG9mBWJyaWQRMFNGWkJ2V211UElJUDhqUkhzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf7eFwm8xMXtt4MglcpX6DnBKI9APEjfGLituLLqyGm1a3LANRGtEM-RGohqU_aem_POE9IpxylxZ3fOgZD4WeVA"
+                                   target="_blank"
+                                   rel="noopener noreferrer">Audio Designer</a>, House
+                            </td>
+                        </tr>
+                    </table>
+
+                    <img
+                        src="assets/ui/horizontal_divider.png"
+                        class="horizontal-divider"
+                        alt=""
+                    >
+
+                    <p>A child explores a seemingly peaceful world where a lantern reveals a hidden realm filled with hostile creatures and scattered pages. Unable to fight back, survival depends on evasion as the child navigates the darkness and uncovers the story behind their journey.</p>
+
+                </div>
+
+
+                <!-- GAME JAM 2026 -->
+                <div class="subsection" data-label="GAME JAM 2026">
+
+                    <h2>GAME JAM 2026</h2>
+
+                    <table class="achievement-table">
+                        <tr><td>Category:</td><td>Technology / Programming (Game Jam)</td></tr>
+                        <tr><td>Organization:</td><td>PUPSC</td></tr>
+                        <tr><td>Placement:</td><td>5th</td></tr>
+                        <tr><td>Level:</td><td>School Level</td></tr>
+                        <tr><td>Year:</td><td>2026</td></tr>
+                        <tr>
+                            <td>Submission:</td>
+                            <td>
+                                <a href="
+https://vengeance-studios.itch.io/stay"
+                                   target="_blank"
+                                   rel="noopener noreferrer">STAY</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Contribution:</td>
+                            <td>
+                                <a href="https://drive.google.com/drive/folders/1qTw-YORtBtZjE0hWmtCBRdSyKNUvkl02?fbclid=IwY2xjawWSKXVleHRuA2FlbQIxMABwZG9mBWJyaWQRMFNGWkJ2V211UElJUDhqUkhzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf7eFwm8xMXtt4MglcpX6DnBKI9APEjfGLituLLqyGm1a3LANRGtEM-RGohqU_aem_POE9IpxylxZ3fOgZD4WeVA"
+                                   target="_blank"
+                                   rel="noopener noreferrer">Audio Designer</a>, House
+                            </td>
+                        </tr>
+                    </table>
+
+                    <img
+                        src="assets/ui/horizontal_divider.png"
+                        class="horizontal-divider"
+                        alt=""
+                    >
+
+                    <p>A narrative adventure game where ordinary days unfold into mysterious nights, revealing hidden truths through conversations, choices, and exploration. As the story progresses, familiar moments take on new meaning, uncovering memories and secrets that never truly fade.</p>
+
+                </div>
+
+
+                <!-- PayPal AI Hackaton -->
+                <div class="subsection" data-label="PayPal AI Hackaton">
+
+                    <a href="https://paypalaihackathon.devpost.com/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <h2>PayPal AI Hackathon</h2>
+                    </a>
+
+                    <table class="achievement-table">
+                        <tr><td>Category:</td><td>Technology / Programming (Hackaton)</td></tr>
+                        <tr><td>Organization:</td><td>PayPal</td></tr>
+                        <tr><td>Placement:</td><td>Participant</td></tr>
+                        <tr><td>Level:</td><td>International</td></tr>
+                        <tr><td>Year:</td><td>2026</td></tr>
+                        <tr>
+                            <td>Submission:</td>
+                            <td>
+                                <a href="
+https://github.com/Zelycx/PayPal-Hackathon
+"
+                                   target="_blank"
+                                   rel="noopener noreferrer">Ellie</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <tr><td>Contribution:</td><td>Front-end Developer, House</td></tr>
+                        </tr>
+                    </table>
+
+                    <img
+                        src="assets/ui/horizontal_divider.png"
+                        class="horizontal-divider"
+                        alt=""
+                    >
+
+                    <p>AI-powered shopping and personal finance assistant. Its purpose is to help users understand their shopping expenses, evaluate purchases against their budget and available balance, and make more informed spending decisions through AI assistance </p>
+
+                </div>
+
+
+                <!-- #HackLaguna -->
+                <div class="subsection" data-label="#HackLaguna">
+
+                    <a href="https://hacklaguna.online/
+"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <h2>#HackLaguna</h2>
+                    </a>
+
+                    <table class="achievement-table">
+                        <tr><td>Category:</td><td>Technology / Programming (Hackaton)</td></tr>
+                        <tr>
+                            <td>Organization:</td>
+                            <td>
+                                <a href="
+https://indigitous.ph/
+"
+                                   target="_blank"
+                                   rel="noopener noreferrer">Indigitous Philippines</a>
+                            </td>
+                        </tr>
+                        <tr><td>Placement:</td><td>Participant</td></tr>
+                        <tr><td>Level:</td><td>Provincial</td></tr>
+                        <tr><td>Year:</td><td>2026</td></tr>
+                        <tr><td>Submission:</td><td>Been There</td></tr>
+                        <tr><td>Contribution:</td><td>Moral Support</td></tr>
+                    </table>
+
+                    <img
+                        src="assets/ui/horizontal_divider.png"
+                        class="horizontal-divider"
+                        alt=""
+                    >
+
+                    <p>A faith-centered, Reddit-style platform for anonymously sharing struggles, exchanging advice, and finding biblical guidance. Members support one another, while priests oversee discussions through dedicated dashboards. The “Been There” feature reminds users they are not alone.</p>
+
+                </div>
+
+
+                <!-- #BuildHybridAI 2026 -->
+                <div class="subsection" data-label="#BuildHybridAI 2026">
+
+                    <a href="
+https://firebasehybridaihackathon.devpost.com/
+
+"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        <h2>#BuildHybridAI</h2>
+                    </a>
+
+                    <table class="achievement-table">
+                        <tr><td>Category:</td><td>Technology / Programming (Hackaton)</td></tr>
+                        <tr><td>Organization:</td><td>Google (Firebase)</td></tr>
+                        <tr><td>Placement:</td><td>Participant</td></tr>
+                        <tr><td>Level:</td><td>International</td></tr>
+                        <tr><td>Year:</td><td>2026</td></tr>
+                        <tr>
+                            <td>Organization:</td>
+                            <td>
+                                <a href="
+https://github.com/Zelycx/Overseer
+"
+                                   target="_blank"
+                                   rel="noopener noreferrer">Overseer</a>
+                            </td>
+                        </tr>
+                        <tr><td>Contribution:</td><td>Front-end Developer</td></tr>
+                    </table>
+
+                    <img
+                        src="assets/ui/horizontal_divider.png"
+                        class="horizontal-divider"
+                        alt=""
+                    >
+
+                    <p>A hybrid AI-powered study and productivity workspace with responsive Web and native Android applications. It brings tasks, schedules, learning materials, and intelligent assistance into one organized environment.</p>
+
+                </div>
+
+
+                <!-- President's Lister -->
+                <div class="subsection" data-label="President's Lister">
+
+                    <h2>President's Lister</h2>
+
+                    <table class="achievement-table">
+                        <tr><td>Category:</td><td>Education</td></tr>
+                        <tr><td>Academic Year(s):</td><td>2025–2026</td></tr>
+                        <tr><td>Grade Level(s):</td><td>Year 1</td></tr>
+                    </table>
+
+                </div>
+
+
+                <!-- Academic Honors -->
+                <div class="subsection" data-label="Academic Honors">
+
+                    <h2>Academic Honors</h2>
+
+                    <table class="achievement-table">
+                        <tr><td>Category:</td><td>Education</td></tr>
+                        <tr><td>Academic Year(s):</td><td>2019–2025</td></tr>
+                        <tr><td>Grade Level(s):</td><td>High School</td></tr>
+                    </table>
+
+                </div>
+
+
+                <!-- 3rd Place – Class Ranking -->
+                <div class="subsection" data-label="3rd Place – Class Ranking">
+
+                    <h2>3rd Place – Class Ranking</h2>
+
+                    <table class="achievement-table">
+                        <tr><td>Category:</td><td>Education</td></tr>
+                        <tr><td>Academic Year(s):</td><td>2012-2013</td></tr>
+                        <tr><td>Grade Level(s):</td><td>Kindergarden</td></tr>
+                    </table>
+
+                </div>
+
+
+                <!-- Division Athletic Association Meet -->
+                <div class="subsection" data-label="Division Athletic Association Meet">
+
+                    <h2>Division Athletic Association Meet</h2>
+
+                    <table class="achievement-table">
+                        <tr><td>Category:</td><td>Sports (Basketball)</td></tr>
+                        <tr><td>Organization:</td><td>Department of Education</td></tr>
+                        <tr><td>Placement:</td><td>Regional Qualifier</td></tr>
+                        <tr><td>Level:</td><td>Division</td></tr>
+                        <tr><td>Year:</td><td>2025</td></tr>
+                        <tr><td>Team:</td><td>PCSHS</td></tr>
+                    </table>
+
+                </div>
+
+
+                <!-- Sketch Competition -->
+                <div class="subsection" data-label="Sketch Competition">
+
+                    <h2>Sketch Competition</h2>
+
+                    <table class="achievement-table">
+                        <tr><td>Category:</td><td>Sketching (Arts)</td></tr>
+                        <tr><td>Organization:</td><td>CKLC</td></tr>
+                        <tr><td>Placement:</td><td>3rd</td></tr>
+                        <tr><td>Level:</td><td>School Level</td></tr>
+                        <tr><td>Year:</td><td>2019</td></tr>
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- =================================
+                 CONTACT
+            ================================== -->
+            <section id="contact" class="portfolio-section">
+
+                <div class="subsection" data-label="Contact Information">
+
+                    <div class="contact-content">
+
+                        <div class="contact-divider"></div>
+
+                        <table class="contact-table">
+
+                            <tr>
+                                <td>Full Name:</td>
+                                <td></td>
+                                <td>Aero Scarem M. Trono</td>
+                            </tr>
+
+                            <tr>
+                                <td>Email Address:</td>
+                                <td></td>
+                                <td>aerotrono@gmail.com</td>
+                            </tr>
+
+                            <tr>
+                                <td>Phone Number:</td>
+                                <td></td>
+                                <td>+63 ********39</td>
+                            </tr>
+
+                            <tr>
+                                <td>Location:</td>
+                                <td></td>
+                                <td>San Pedro, Laguna</td>
+                            </tr>
+
+                            <tr>
+                                <td>Online Presence:</td>
+                                <td></td>
+                                <td>
+                                    <a
+                                        href="https://www.facebook.com/aero.trono"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >Facebook</a>
+
+                                    |
+
+                                    <a
+                                        href="https://https://github.com/trono-wq"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >GitHub</a>
+                                </td>
+                            </tr>
+
+                        </table>
+
+                    </div>
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- =========================================
+         LAYOUT NAVIGATION LEGEND
+    ========================================== -->
+    <div id="subsection-navigation-legend">
+
+        <img src="assets/ui/subsection_navigation.png" alt="">
+        <span>:Layout Navigation</span>
+
+        <div id="light-mode-link">
+            <p>
+                <a href="#" id="light-mode-toggle">Light Mode</a>
+            </p>
+        </div>
+
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================== -->
+    <script src="script.js"></script>
+
+</body>
+</html>
